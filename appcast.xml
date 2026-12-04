@@ -1081,5 +1081,44 @@
 </html>]]></description>
             <enclosure url="https://github.com/seanogdev/talktu-releases/releases/download/v1.3.2/Talktu-1.3.2.zip" type="application/octet-stream" sparkle:edSignature="GtJFgfn5BSmV0y1YVz3u4y0D5K8msypZwaF+Ty6g/wnUz4pN/MKm7ZDoXPsGqw2QnWn2sI8/CrWIVs58vwNCBg==" length="25108416"/>
         </item>
+        <item>
+            <title>v1.4.0</title>
+            <pubDate>Fri, 04 Dec 2026 20:46:10 +0000</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 13px;
+    color: #1d1d1f;
+    margin: 8px 12px;
+  }
+  a { color: #0a5cff; }
+  h1, h2, h3 { font-size: 1.1em; margin: 0.6em 0 0.3em; }
+  .anchor { display: none; }
+  ul, ol { margin: 0.3em 0; padding-left: 1.2em; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; }
+    a { color: #6ea8fe; }
+  }
+</style>
+</head>
+<body>
+
+<h2 dir="auto">What's Changed</h2>
+<h3 dir="auto">Improved</h3>
+<ul dir="auto">
+<li>Keep version numbers and the exact spelling of names when matching words on screen</li>
+<li>Paste your cleaned-up dictation sooner</li>
+<li>Clean up your dictation faster</li>
+</ul>
+</body>
+</html>]]></description>
+            <enclosure url="https://github.com/seanogdev/talktu-releases/releases/download/v1.4.0/Talktu-1.4.0.zip" type="application/octet-stream" sparkle:edSignature="hqeFQ6FzJqFMy3pHt11bQ4EOdxGuXl529XjYC9jQNnM7kl5tHYuW3+TZgSlLu3wcyxhGRKudJOYqfcmgg6mjAw==" length="25114044"/>
+        </item>
 </channel>
 </rss>
